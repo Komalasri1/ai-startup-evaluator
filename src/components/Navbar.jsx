@@ -5,7 +5,7 @@ function Navbar() {
     <nav className="flex justify-between items-center px-10 py-5 bg-slate-900 border-b border-slate-700">
 
       <h1 className="text-2xl font-bold text-blue-400">
-        StartupAI
+        Idea Evaluator
       </h1>
 
       <div className="space-x-6">

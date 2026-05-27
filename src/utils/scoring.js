@@ -2,7 +2,7 @@ export function calculateScore(data) {
 
   let score = 50;
 
-  let strengths = [];
+  let strengths = [];git add .
   let risks = [];
   let recommendations = [];
 
